@@ -1,0 +1,9 @@
+{
+  "name": "practica-performance-k6",
+  "version": "1.0.0",
+  "description": "Pruebas de rendimiento de una API utilizando k6",
+  "scripts": {
+    "test": "k6 run performance.js",
+    "report": "k6 run --summary-export=resultados/reporte.json performance.js"
+  }
+}
